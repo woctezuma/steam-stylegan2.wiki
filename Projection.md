@@ -1,5 +1,11 @@
 # Projection
 
+Each row corresponds to a different game.
+From left to right, the columns correspond to :
+1.  the generated image obtained at the start of the projection,
+2.  the generated image obtained at the end of the projection,
+3.  the target (real) image.
+
 <img alt="Projected image n°1/5" src="https://raw.githubusercontent.com/wiki/woctezuma/steam-stylegan2/img/00060-project-real-images/image0000-step0200.jpg" width="150"><img alt="Projected image n°5/5" src="https://raw.githubusercontent.com/wiki/woctezuma/steam-stylegan2/img/00060-project-real-images/image0000-step1000.jpg" width="150"><img alt="Target image" src="https://raw.githubusercontent.com/wiki/woctezuma/steam-stylegan2/img/00060-project-real-images/image0000-target.jpg" width="150">
 
 <img alt="Projected image n°1/5" src="https://raw.githubusercontent.com/wiki/woctezuma/steam-stylegan2/img/00060-project-real-images/image0001-step0200.jpg" width="150"><img alt="Projected image n°5/5" src="https://raw.githubusercontent.com/wiki/woctezuma/steam-stylegan2/img/00060-project-real-images/image0001-step1000.jpg" width="150"><img alt="Target image" src="https://raw.githubusercontent.com/wiki/woctezuma/steam-stylegan2/img/00060-project-real-images/image0001-target.jpg" width="150">
